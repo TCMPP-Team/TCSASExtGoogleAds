@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "TCSASExtGoogleAds",
-            url: "https://tmf-warehouse-1314481471.cos.ap-beijing.myqcloud.com/tcmpp/ios-sdk/TCSASExtGoogleAds/2.2.6/TCSASExtGoogleAds_2.2.6.xcframework.zip",
-            checksum: "ba8cb9bd2bccb547ace31cbe16ae24012a8cdbc15be20ae129cbbcd7628d23fa"
+            url: "https://tmf-warehouse-1314481471.cos.ap-beijing.myqcloud.com/tcmpp/ios-sdk/noshark/TCSASExtGoogleAds/2.2.7/18/TCSASExtGoogleAds_2.2.7.xcframework.zip",
+            checksum: "7161eaaaf21629af29bcad27daa9d9eb4eeef0769afd5699e06d87c83482ffff"
 
         )
     ]
